@@ -1,0 +1,10 @@
+[workspace]
+resolver = "2"
+members = [
+    "katas/01-boolean-blindness",
+    "katas/02-parse-dont-validate",
+    "katas/03-stringly-events",
+    "katas/04-typestate",
+    "katas/05-arena",
+    "katas/06-soa",
+]

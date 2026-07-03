@@ -1,0 +1,4 @@
+[package]
+name = "kata02_parse_dont_validate"
+version = "0.1.0"
+edition = "2021"

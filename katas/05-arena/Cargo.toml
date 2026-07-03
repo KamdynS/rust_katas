@@ -1,0 +1,4 @@
+[package]
+name = "kata05_arena"
+version = "0.1.0"
+edition = "2021"
